@@ -1,76 +1,69 @@
-🎬 Movie Finder App
+# 🎬 Movie Finder App
 
-A modern, fast, and responsive movie discovery web application built with React, Vite, and The Movie Database (TMDB) API.
+A modern, fast, and responsive movie discovery web application built with **React**, **Vite**, and **The Movie Database (TMDB) API**.
+
 The app allows users to explore popular movies, search for any movie, view detailed information, browse similar movies, and navigate smoothly with pagination.
 
-🚀 Live Demo
+---
 
-🔗 Live Website: https://tubular-fairy-0a9d3f.netlify.app/
-🎥 Demo Video: https://drive.google.com/file/d/1X44ZiUjOGZciw8eqppidVsFFkrkOdLOe/view?usp=sharing
+## 🚀 Live Demo
 
-The live demo allows you to explore the full functionality of the app without cloning the project.
+🔗 **Live Website:**  
+https://tubular-fairy-0a9d3f.netlify.app/
 
+🎥 **Demo Video:**  
+https://drive.google.com/file/d/1X44ZiUjOGZciw8eqppidVsFFkrkOdLOe/view?usp=sharing
 
-✨ Features
+> The live demo allows you to explore the full functionality of the app without cloning the project.
 
-🔍 Search Movies
+---
 
-Search for any movie by name
+## ✨ Features
 
-Dedicated search results page
+### 🔍 Search Movies
+- Search for any movie by name  
+- Dedicated search results page  
+- Clean UI without breaking the navbar layout  
 
-Clean UI without breaking navbar layout
+### 🎞 Movie Details Page
+- Poster, title, overview, release date, rating, and genres  
+- Fully responsive layout  
 
-🎞 Movie Details Page
+### 🔁 Similar Movies
+- Displays related movies based on the selected movie  
+- Encourages continuous browsing  
 
-Poster, title, overview, release date, rating, and genres
+### 📄 Pagination
+- Smooth pagination for large movie lists  
+- Prevents loading hundreds of pages at once  
 
-Fully responsive layout
+### 🏠 Popular Movies Page
+- Browse trending and popular movies from TMDB  
 
-🔁 Similar Movies
+### ❌ 404 Page
+- Custom "Not Found" page with navigation back to Home  
 
-Shows related movies based on the selected movie
+### ⚡ Fast Performance
+- Built with Vite for ultra-fast development and builds  
 
-Encourages continuous browsing
+---
 
-📄 Pagination
+## 🛠 Tech Stack
 
-Smooth pagination for large movie lists
+### Frontend
+- React  
+- React Router DOM  
+- Vite  
+- CSS (Custom Styling)  
 
-Prevents loading hundreds of pages at once
+### API
+- TMDB (The Movie Database)
 
-🏠 Popular Movies Page
+### Icons
+- React Icons  
 
-Browse trending and popular movies from TMDB
-
-❌ 404 Page
-
-Custom Not Found page with navigation back to home
-
-⚡ Fast Performance
-
-Built with Vite for ultra-fast development and builds
-
-🛠 Tech Stack
-
-Frontend
-
-React
-
-React Router DOM
-
-Vite
-
-CSS (Custom Styling)
-
-API
-
-TMDB (The Movie Database)
-
-Icons
-
-React Icons
-
+---
+```
 📂 Project Structure
 src/
 │
@@ -91,50 +84,50 @@ src/
 ├── App.jsx
 ├── main.jsx
 └── index.css
-
-🔑 Environment Variables
-
-Create a .env file in the root directory and add your TMDB token:
-
-VITE_TMDB_TOKEN=your_tmdb_api_token_here
+```
 
 
-You can get a token from:
-https://www.themoviedb.org/settings/api
+## 🔑 Environment Variables
+
+Create a `.env` file in the root directory and add:
+
+env VITE_TMDB_TOKEN=your_tmdb_api_token_here
 
 🧠 How It Works
 
-The app fetches data from TMDB using a centralized API helper.
+All API requests are handled through a centralized TMDB helper
 
-Searching redirects the user to a dedicated search results page using URL parameters.
+Searching redirects the user to a dedicated results page using URL parameters
 
-Pagination is handled dynamically based on TMDB’s page limits.
+Pagination is dynamically handled based on TMDB limits
 
-Movie details and similar movies are loaded dynamically per movie ID.
+Movie details and similar movies are fetched using the movie ID
 
 ▶️ Getting Started
-
 1️⃣ Clone the repository
-git clone 
-cd movie-finder
+
 
 2️⃣ Install dependencies
+
 npm install
+
 
 3️⃣ Run the project
 npm run dev
 
-🌍 Deployment (Recommended)
 
-You can deploy this project easily using:
+
+🌍 Deployment
+
+You can deploy this project easily using one of the following platforms:
 
 ✅ Vercel (Recommended)
 
-Connect GitHub repo
+Connect your GitHub repository
 
-Set environment variable VITE_TMDB_TOKEN
+Add VITE_TMDB_TOKEN as an environment variable
 
-One-click deploy
+One-click deployment
 
 🔗 https://vercel.com
 
@@ -148,9 +141,9 @@ Publish directory: dist
 
 🎯 Future Improvements
 
-⭐ Add favorites/watchlist
+⭐ Add favorites / watchlist
 
-🎭 Filter by genre
+🎭 Filter movies by genre
 
 🌙 Dark mode
 
