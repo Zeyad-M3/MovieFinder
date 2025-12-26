@@ -1,18 +1,163 @@
-# React + Vite
+🎬 Movie Finder App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, fast, and responsive movie discovery web application built with React, Vite, and The Movie Database (TMDB) API.
+The app allows users to explore popular movies, search for any movie, view detailed information, browse similar movies, and navigate smoothly with pagination.
 
-Currently, two official plugins are available:
+🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 Live Website: https://tubular-fairy-0a9d3f.netlify.app/
+🎥 Demo Video: https://drive.google.com/file/d/1X44ZiUjOGZciw8eqppidVsFFkrkOdLOe/view?usp=sharing
 
-## React Compiler
+The live demo allows you to explore the full functionality of the app without cloning the project.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
 
-Note: This will impact Vite dev & build performances.
+✨ Features
 
-## Expanding the ESLint configuration
+🔍 Search Movies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Search for any movie by name
+
+Dedicated search results page
+
+Clean UI without breaking navbar layout
+
+🎞 Movie Details Page
+
+Poster, title, overview, release date, rating, and genres
+
+Fully responsive layout
+
+🔁 Similar Movies
+
+Shows related movies based on the selected movie
+
+Encourages continuous browsing
+
+📄 Pagination
+
+Smooth pagination for large movie lists
+
+Prevents loading hundreds of pages at once
+
+🏠 Popular Movies Page
+
+Browse trending and popular movies from TMDB
+
+❌ 404 Page
+
+Custom Not Found page with navigation back to home
+
+⚡ Fast Performance
+
+Built with Vite for ultra-fast development and builds
+
+🛠 Tech Stack
+
+Frontend
+
+React
+
+React Router DOM
+
+Vite
+
+CSS (Custom Styling)
+
+API
+
+TMDB (The Movie Database)
+
+Icons
+
+React Icons
+
+📂 Project Structure
+src/
+│
+├── Api/
+│   └── Tmdb.js
+│
+├── comp/
+│   ├── Nav.jsx
+│   ├── Home.jsx
+│   ├── AllMov.jsx
+│   ├── MovieDetails.jsx
+│   ├── NotFound.jsx
+│   └── Search/
+│       ├── SearchResults.jsx
+│       ├── SearchResultsPage.jsx
+│       └── PaginationPage.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+
+🔑 Environment Variables
+
+Create a .env file in the root directory and add your TMDB token:
+
+VITE_TMDB_TOKEN=your_tmdb_api_token_here
+
+
+You can get a token from:
+https://www.themoviedb.org/settings/api
+
+🧠 How It Works
+
+The app fetches data from TMDB using a centralized API helper.
+
+Searching redirects the user to a dedicated search results page using URL parameters.
+
+Pagination is handled dynamically based on TMDB’s page limits.
+
+Movie details and similar movies are loaded dynamically per movie ID.
+
+▶️ Getting Started
+
+1️⃣ Clone the repository
+git clone 
+cd movie-finder
+
+2️⃣ Install dependencies
+npm install
+
+3️⃣ Run the project
+npm run dev
+
+🌍 Deployment (Recommended)
+
+You can deploy this project easily using:
+
+✅ Vercel (Recommended)
+
+Connect GitHub repo
+
+Set environment variable VITE_TMDB_TOKEN
+
+One-click deploy
+
+🔗 https://vercel.com
+
+✅ Netlify
+
+Build command: npm run build
+
+Publish directory: dist
+
+🔗 https://www.netlify.com
+
+🎯 Future Improvements
+
+⭐ Add favorites/watchlist
+
+🎭 Filter by genre
+
+🌙 Dark mode
+
+🔐 User authentication
+
+🎥 Movie trailers
+
+⭐ Support
+
+If you like this project, please consider giving it a ⭐ on GitHub — it really helps!
