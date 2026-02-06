@@ -8,8 +8,6 @@ The app allows users to explore popular movies, search for any movie, view detai
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:**  
-https://tubular-fairy-0a9d3f.netlify.app/
 
 🎥 **Demo Video:**  
 https://drive.google.com/file/d/1X44ZiUjOGZciw8eqppidVsFFkrkOdLOe/view?usp=sharing
